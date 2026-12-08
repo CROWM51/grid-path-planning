@@ -44,4 +44,4 @@ python experiment.py --help
 
 ## 方法出处与报告使用
 
-Dijkstra 算法源自 E. W. Dijkstra（1959）的 *A note on two problems in connexion with graphs*。A* 源自 P. E. Hart、N. J. Nilsson 和 B. Raphael（1968）的 *A Formal Basis for the Heuristic Determination of Minimum Cost Paths*。本项目代码由 AI 辅助生成。报告中请说明实际使用的工具、数据来源和实验参数，并基于自己的复跑结果与案例观察撰写分析。
+Dijkstra 算法源自 E. W. Dijkstra（1959）的 *A note on two problems in connexion with graphs*。A* 源自 P. E. Hart、N. J. Nilsson 和 B. Raphael（1968）的 *A Formal Basis for the Heuristic Determination of Minimum Cost Paths*。
